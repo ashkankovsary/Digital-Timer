@@ -1,0 +1,15 @@
+# Proteus temporary and backup files
+*.workspace
+*.pdsbak
+*.bak
+Last Loaded*
+Backup of*
+Project Backups/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
